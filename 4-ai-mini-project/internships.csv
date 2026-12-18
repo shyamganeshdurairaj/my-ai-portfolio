@@ -1,0 +1,97 @@
+internship_id,company,role,skills_required,mode,city,stipend,deadline
+INT0001,Ember Studio,UI/UX Design Intern,figma;canva;wireframing,Remote,Remote,12000,2027-02-08
+INT0002,Harbor Logic,Backend Developer Intern,docker;git;django;sql;rest api,Onsite,Bengaluru,20000,2026-12-18
+INT0003,Aster Robotics,Content Writing Intern,content writing;wordpress;seo;editing;research,Hybrid,Kochi,8000,2027-01-30
+INT0004,Greenleaf Analytics,Machine Learning Intern,python;numpy;statistics;tensorflow;scikit-learn,Hybrid,Ahmedabad,12000,2027-02-01
+INT0005,Nimbus Labs,Finance Analyst Intern,statistics;excel;ms office;accounting;financial modelling,Remote,Remote,30000,2027-02-09
+INT0006,Terra Cloudworks,Machine Learning Intern,numpy;tensorflow;pandas;statistics;python,Hybrid,Pune,0,2026-12-24
+INT0007,Pinnacle Finserv,Finance Analyst Intern,ms office;statistics;accounting;excel,Hybrid,Bengaluru,30000,2027-01-24
+INT0008,Greenleaf Analytics,Mobile App Intern,rest api;firebase;git;dart,Onsite,Pune,5000,2026-12-25
+INT0009,Aster Robotics,Cyber Security Intern,wireshark;python;security basics;linux,Hybrid,Bengaluru,18000,2027-02-06
+INT0010,Sunrise Digital,Content Writing Intern,editing;content writing;seo,Onsite,Mumbai,10000,2027-01-04
+INT0011,Quill & Co,Digital Marketing Intern,google analytics;content writing;social media,Hybrid,Kochi,35000,2027-01-16
+INT0012,Ironwood Security,Data Analyst Intern,power bi;pandas;python,Remote,Remote,25000,2027-02-05
+INT0013,Quill & Co,Business Analyst Intern,power bi;documentation;excel;sql;communication,Hybrid,Coimbatore,20000,2026-12-23
+INT0014,Aster Robotics,UI/UX Design Intern,canva;user research;wireframing,Onsite,Coimbatore,30000,2026-12-07
+INT0015,Aster Robotics,HR Operations Intern,ms office;documentation;recruitment;communication;excel,Hybrid,Hyderabad,8000,2027-01-19
+INT0016,Orchid Software,Mobile App Intern,git;rest api;flutter,Remote,Remote,30000,2027-01-22
+INT0017,Maple Bridge,UI/UX Design Intern,canva;wireframing;user research,Remote,Remote,0,2027-01-12
+INT0018,Greenleaf Analytics,UI/UX Design Intern,prototyping;user research;canva;figma,Onsite,Bengaluru,18000,2027-01-16
+INT0019,Maple Bridge,UI/UX Design Intern,figma;wireframing;user research;prototyping;canva,Onsite,Bengaluru,25000,2027-02-04
+INT0020,Skyline Media,Cyber Security Intern,wireshark;linux;security basics;python,Hybrid,Hyderabad,15000,2027-02-06
+INT0021,Aster Robotics,Cloud & DevOps Intern,linux;aws;git;ci/cd;docker,Hybrid,Coimbatore,5000,2027-01-23
+INT0022,Terra Cloudworks,Mobile App Intern,rest api;dart;firebase,Remote,Remote,25000,2027-02-10
+INT0023,Vertex Minds,Mobile App Intern,rest api;flutter;dart,Hybrid,Kochi,18000,2027-01-08
+INT0024,Zenith Data,Mobile App Intern,flutter;git;firebase;rest api,Onsite,Ahmedabad,5000,2027-02-12
+INT0025,Greenleaf Analytics,Content Writing Intern,seo;content writing;research,Hybrid,Hyderabad,8000,2027-01-09
+INT0026,Maple Bridge,Cyber Security Intern,linux;networking;wireshark,Remote,Remote,15000,2026-12-02
+INT0027,Quill & Co,Machine Learning Intern,pandas;statistics;scikit-learn;tensorflow,Hybrid,Bengaluru,5000,2027-01-07
+INT0028,Quill & Co,Data Analyst Intern,power bi;sql;excel,Hybrid,Bengaluru,35000,2026-11-28
+INT0029,Skyline Media,UI/UX Design Intern,canva;user research;prototyping;wireframing;figma,Onsite,Coimbatore,0,2027-01-01
+INT0030,Pixel Forge,Backend Developer Intern,python;git;rest api;docker,Onsite,Bengaluru,15000,2026-12-04
+INT0031,Skyline Media,UI/UX Design Intern,figma;user research;canva;wireframing;prototyping,Hybrid,Ahmedabad,25000,2027-02-04
+INT0032,Orchid Software,Machine Learning Intern,scikit-learn;python;numpy,Onsite,Hyderabad,12000,2026-12-16
+INT0033,Aster Robotics,Machine Learning Intern,tensorflow;statistics;pandas,Remote,Remote,35000,2026-12-19
+INT0034,Lumen Works,Data Analyst Intern,excel;sql;power bi;pandas,Hybrid,Hyderabad,20000,2027-01-20
+INT0035,Coral Apps,Mobile App Intern,firebase;rest api;dart,Remote,Remote,15000,2027-01-08
+INT0036,Maple Bridge,Finance Analyst Intern,financial modelling;excel;ms office;accounting,Remote,Remote,0,2027-01-10
+INT0037,Aster Robotics,Data Analyst Intern,sql;pandas;excel;power bi,Remote,Remote,35000,2027-01-22
+INT0038,Orchid Software,Content Writing Intern,content writing;wordpress;seo;editing,Remote,Remote,10000,2027-02-11
+INT0039,Harbor Logic,Backend Developer Intern,rest api;django;sql;python,Remote,Remote,0,2026-12-05
+INT0040,Harbor Logic,Digital Marketing Intern,social media;content writing;canva;seo;google analytics,Onsite,Chennai,18000,2026-11-29
+INT0041,Pinnacle Finserv,Content Writing Intern,editing;content writing;research;wordpress;seo,Hybrid,Pune,30000,2026-12-14
+INT0042,Lumen Works,Data Analyst Intern,power bi;statistics;python,Onsite,Kochi,5000,2027-02-07
+INT0043,BlueOrbit Tech,Digital Marketing Intern,google analytics;content writing;seo;canva;social media,Onsite,Mumbai,30000,2027-02-14
+INT0044,Coral Apps,Business Analyst Intern,communication;power bi;documentation;excel,Remote,Remote,15000,2026-11-26
+INT0045,Harbor Logic,Machine Learning Intern,numpy;tensorflow;scikit-learn;statistics;python,Remote,Remote,10000,2027-01-30
+INT0046,Harbor Logic,Web Developer Intern,css;html;git;node.js;javascript,Onsite,Coimbatore,8000,2027-02-13
+INT0047,Harbor Logic,Web Developer Intern,node.js;react;git;css;html,Remote,Remote,10000,2027-02-05
+INT0048,Aster Robotics,HR Operations Intern,excel;communication;documentation;recruitment;ms office,Onsite,Hyderabad,12000,2026-11-20
+INT0049,Harbor Logic,Mobile App Intern,git;rest api;firebase;flutter;dart,Hybrid,Ahmedabad,35000,2026-11-24
+INT0050,Aster Robotics,HR Operations Intern,excel;communication;documentation,Hybrid,Mumbai,20000,2027-01-18
+INT0051,Aster Robotics,Finance Analyst Intern,statistics;ms office;financial modelling;accounting;excel,Hybrid,Kochi,8000,2026-12-31
+INT0052,Terra Cloudworks,Data Analyst Intern,pandas;statistics;power bi;sql,Onsite,Mumbai,18000,2026-12-17
+INT0053,Pixel Forge,UI/UX Design Intern,canva;user research;figma,Onsite,Bengaluru,30000,2026-12-29
+INT0054,Orchid Software,Data Analyst Intern,statistics;excel;sql;python,Remote,Remote,30000,2026-12-19
+INT0055,Coral Apps,Data Analyst Intern,pandas;excel;sql;statistics,Hybrid,Delhi,35000,2027-01-21
+INT0056,Ironwood Security,Machine Learning Intern,tensorflow;scikit-learn;statistics,Hybrid,Pune,25000,2027-01-06
+INT0057,Harbor Logic,Content Writing Intern,wordpress;editing;content writing,Hybrid,Hyderabad,10000,2027-01-31
+INT0058,Maple Bridge,Cyber Security Intern,security basics;python;wireshark;networking;linux,Hybrid,Delhi,8000,2027-01-29
+INT0059,Greenleaf Analytics,Business Analyst Intern,sql;documentation;communication;excel;power bi,Onsite,Ahmedabad,12000,2026-12-30
+INT0060,Maple Bridge,Machine Learning Intern,tensorflow;statistics;scikit-learn,Remote,Remote,5000,2027-01-21
+INT0061,Aster Robotics,Digital Marketing Intern,content writing;seo;social media;canva;google analytics,Remote,Remote,35000,2027-02-14
+INT0062,Pixel Forge,HR Operations Intern,recruitment;communication;ms office;documentation;excel,Onsite,Delhi,8000,2026-12-16
+INT0063,Lumen Works,Mobile App Intern,firebase;rest api;dart,Remote,Remote,0,2027-01-14
+INT0064,Nimbus Labs,Finance Analyst Intern,ms office;accounting;excel;statistics,Onsite,Coimbatore,35000,2026-12-01
+INT0065,Greenleaf Analytics,Finance Analyst Intern,accounting;excel;ms office;financial modelling;statistics,Hybrid,Pune,10000,2027-01-24
+INT0066,Pixel Forge,Cloud & DevOps Intern,ci/cd;docker;linux;aws;python,Onsite,Delhi,5000,2027-02-01
+INT0067,Harbor Logic,HR Operations Intern,documentation;excel;communication;recruitment,Onsite,Delhi,20000,2027-01-07
+INT0068,Sunrise Digital,Finance Analyst Intern,excel;financial modelling;accounting,Hybrid,Coimbatore,30000,2027-01-18
+INT0069,Terra Cloudworks,Data Analyst Intern,excel;pandas;sql,Onsite,Kochi,15000,2027-01-01
+INT0070,BlueOrbit Tech,UI/UX Design Intern,wireframing;user research;prototyping;figma;canva,Remote,Remote,0,2026-12-03
+INT0071,Quill & Co,HR Operations Intern,ms office;recruitment;documentation;excel;communication,Hybrid,Ahmedabad,25000,2026-12-03
+INT0072,Maple Bridge,Web Developer Intern,javascript;node.js;css;html;react,Remote,Remote,20000,2027-01-27
+INT0073,Quill & Co,HR Operations Intern,recruitment;communication;ms office;excel,Hybrid,Mumbai,12000,2027-01-02
+INT0074,Ironwood Security,HR Operations Intern,documentation;communication;excel,Onsite,Delhi,12000,2026-12-13
+INT0075,Lumen Works,Web Developer Intern,css;javascript;node.js,Hybrid,Chennai,30000,2027-02-13
+INT0076,Ember Studio,Business Analyst Intern,power bi;excel;documentation,Remote,Remote,18000,2026-12-23
+INT0077,Ironwood Security,Finance Analyst Intern,accounting;statistics;ms office;excel;financial modelling,Hybrid,Coimbatore,8000,2027-02-10
+INT0078,Ironwood Security,Backend Developer Intern,rest api;docker;python,Onsite,Ahmedabad,25000,2027-01-13
+INT0079,Skyline Media,Business Analyst Intern,sql;documentation;excel;communication;power bi,Remote,Remote,25000,2027-01-09
+INT0080,Vertex Minds,Finance Analyst Intern,financial modelling;statistics;accounting;ms office;excel,Hybrid,Mumbai,0,2027-01-21
+INT0081,Quill & Co,Finance Analyst Intern,accounting;statistics;financial modelling,Hybrid,Bengaluru,25000,2026-12-17
+INT0082,Zenith Data,HR Operations Intern,excel;recruitment;documentation;communication;ms office,Onsite,Mumbai,8000,2027-02-02
+INT0083,Orchid Software,HR Operations Intern,communication;excel;ms office,Hybrid,Ahmedabad,30000,2026-12-02
+INT0084,Greenleaf Analytics,Cloud & DevOps Intern,python;ci/cd;linux;docker;git,Hybrid,Hyderabad,20000,2027-01-07
+INT0085,Aster Robotics,Digital Marketing Intern,content writing;social media;canva,Hybrid,Kochi,8000,2027-02-07
+INT0086,Nimbus Labs,Finance Analyst Intern,accounting;ms office;financial modelling,Onsite,Kochi,12000,2027-01-20
+INT0087,Nimbus Labs,Backend Developer Intern,python;rest api;django;git;sql,Remote,Remote,15000,2027-02-14
+INT0088,Orchid Software,Cloud & DevOps Intern,git;python;docker,Hybrid,Hyderabad,30000,2027-02-03
+INT0089,Greenleaf Analytics,Data Analyst Intern,excel;power bi;pandas,Onsite,Mumbai,12000,2027-01-01
+INT0090,Ironwood Security,Backend Developer Intern,git;rest api;sql,Remote,Remote,8000,2027-01-01
+INT0091,Greenleaf Analytics,Web Developer Intern,javascript;react;node.js;css;html,Hybrid,Chennai,30000,2026-12-23
+INT0092,Vertex Minds,Mobile App Intern,rest api;git;flutter;dart,Onsite,Ahmedabad,25000,2026-11-27
+INT0093,Pixel Forge,Cyber Security Intern,wireshark;linux;security basics;python,Onsite,Delhi,18000,2027-02-11
+INT0094,Sunrise Digital,UI/UX Design Intern,figma;prototyping;canva,Remote,Remote,25000,2027-01-02
+INT0095,Greenleaf Analytics,Data Analyst Intern,pandas;power bi;excel;statistics,Remote,Remote,35000,2027-01-08
+INT0096,Sunrise Digital,Data Analyst Intern,sql;power bi;excel,Onsite,Kochi,12000,2026-12-31
